@@ -1,3 +1,19 @@
 from django.db import models
 
-# Create your models here.
+from apps.doctors.models import Doctor
+from apps.patients.models import Patient
+
+
+class PatientDoctorMapping(models.Model):
+
+    patient = models.ForeignKey(Patient, on_delete=models.CASCADE, related_name="mappings")
+    doctor = models.ForeignKey(Doctor, on_delete=models.CASCADE, related_name="mappings")
+    assigned_at = models.DateTimeField(auto_now_add=True)   # set once, when created
+
+    class Meta:
+       
+        unique_together = ("patient", "doctor")
+        ordering = ["-assigned_at"]
+
+    def __str__(self):
+        return f"{self.patient} -> {self.doctor}"
