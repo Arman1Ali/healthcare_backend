@@ -50,6 +50,8 @@ INSTALLED_APPS = [
     "apps.mappings",
 ]
 
+
+
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
     'django.contrib.sessions.middleware.SessionMiddleware',
