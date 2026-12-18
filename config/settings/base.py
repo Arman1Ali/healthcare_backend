@@ -163,3 +163,5 @@ SPECTACULAR_SETTINGS = {
     "DESCRIPTION": "Patients, doctors and patient-doctor mappings",
     "VERSION": "1.0.0",
 }
+
+AUTH_USER_MODEL = "accounts.User"

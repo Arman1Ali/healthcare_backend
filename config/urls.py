@@ -28,5 +28,5 @@ urlpatterns = [
     path("api/auth/", include("apps.accounts.urls")),
     ## Patients  Urls
     path("api/patients/", include("apps.patients.urls")),
-
+    path("api/doctors/", include("apps.doctors.urls"))
 ]
